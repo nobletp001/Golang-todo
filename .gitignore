@@ -1,0 +1,33 @@
+# --- Go build outputs ---
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+*.prof
+*.coverprofile
+
+# --- Build / dist directories ---
+bin/
+build/
+dist/
+
+# --- Air (live reload) temp folder ---
+tmp/
+temp/
+
+# --- Logs ---
+*.log
+
+# --- IDE / editor junk ---
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.swo
+
+# --- Env files ---
+.env
+.env.*
+!.env.example
